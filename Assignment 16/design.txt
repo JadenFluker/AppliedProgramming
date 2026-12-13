@@ -1,0 +1,28 @@
+course registration system - design
+
+this is the course registration system from the session 12 class diagram. it keeps track of students, instructors, courses and who is signed up for what. it has a tkinter window and saves everything in a json file so the data is still there next time.
+
+registration.py has the 9 classes. registration_data.py loads and saves registration.json and has the find and add functions. registration_gui.py is the window, run that one. registration.json is the data, it comes with some sample students, instructors and courses. keep all the files in one folder. needs python 3 and tkinter, nothing else.
+
+the classes
+Person - name, email, get_name(), get_email()
+Student (is a Person) - student_id, major, register(), drop(), get_schedule()
+Instructor (is a Person) - employee_id, office, assign_course(), get_courses()
+TeachingAssistant (is a Student and an Instructor) - hours_per_week, assist()
+Course - course_id, title, credits, capacity, is_full(), get_info()
+OnlineCourse (is a Course) - platform, link, get_info()
+InPersonCourse (is a Course) - room, meeting_time, get_info()
+Department - name, add_course(), list_courses()
+Enrollment - date, status, cancel()
+
+inheritance: Student and Instructor inherit from Person. OnlineCourse and InPersonCourse inherit from Course. TeachingAssistant inherits from both Student and Instructor, so a ta can register for courses and help teach them. OnlineCourse and InPersonCourse both override get_info() to add the platform and link or the room and meeting time.
+
+an Enrollment connects one Student to one Course. it adds itself to the student and the course so the student can see their courses and the course can count its seats. cancelling keeps the record and opens the seat back up. a Course has one Instructor, any number of assistants and one Department.
+
+the program refuses empty names, ids and other text, an email without an @, credits outside 1 to 6, capacity outside 1 to 500 and ta hours outside 1 to 40. it also refuses ids that are already used, registering twice for the same course, registering for a full course and dropping a course the student isnt in.
+
+registration.json has four lists: departments, courses, people and enrollments. a person has a "kind" of student, instructor or ta. a course has a "kind" of online or inperson and holds the employee ids of its instructor and assistants. an enrollment holds a student id, a course id, a date and a status. no file means it starts empty and makes one on the first save. a broken file makes the program say so and quit so it doesnt save over it. every change in the window is saved right away.
+
+the window has three tabs. people has a list of everyone and a form to add a student, instructor or ta. courses has a list with details, a form to add an online or in person course and buttons to assign an instructor or add an assistant. enroll has a student list and a course list with register and drop buttons, and the schedule and credits show underneath. errors show up as a popup and nothing changes.
+
+what isnt in the diagram: a course keeps its instructor, assistants, department and enrollments, a student keeps their enrollments, an instructor keeps their courses and a ta keeps the courses they assist. Course also has count_enrolled() which is_full() uses. the load, save and find functions in registration_data.py arent classes so they arent in the diagram.

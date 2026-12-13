@@ -1,0 +1,169 @@
+{
+ "departments": [
+  "Computer Science",
+  "Mathematics",
+  "Biology"
+ ],
+ "courses": [
+  {
+   "kind": "online",
+   "course_id": "CS101",
+   "title": "Intro to Python",
+   "credits": 3,
+   "capacity": 30,
+   "department": "Computer Science",
+   "platform": "Blackboard",
+   "link": "https://learn.example.com/cs101",
+   "instructor": "E100",
+   "assistants": [
+    "E200"
+   ]
+  },
+  {
+   "kind": "inperson",
+   "course_id": "CS201",
+   "title": "Data Structures",
+   "credits": 4,
+   "capacity": 25,
+   "department": "Computer Science",
+   "room": "Hall 204",
+   "meeting_time": "MWF 9:00 AM",
+   "instructor": "E100",
+   "assistants": []
+  },
+  {
+   "kind": "inperson",
+   "course_id": "MATH150",
+   "title": "Calculus I",
+   "credits": 4,
+   "capacity": 2,
+   "department": "Mathematics",
+   "room": "Hall 110",
+   "meeting_time": "TTh 1:00 PM",
+   "instructor": "E101",
+   "assistants": []
+  },
+  {
+   "kind": "online",
+   "course_id": "BIO110",
+   "title": "Intro to Biology",
+   "credits": 3,
+   "capacity": 20,
+   "department": "Biology",
+   "platform": "Zoom",
+   "link": "https://zoom.example.com/bio110",
+   "instructor": null,
+   "assistants": []
+  }
+ ],
+ "people": [
+  {
+   "kind": "student",
+   "name": "Maya Johnson",
+   "email": "maya.johnson@example.com",
+   "student_id": "S1001",
+   "major": "Computer Science"
+  },
+  {
+   "kind": "student",
+   "name": "Luis Ortega",
+   "email": "luis.ortega@example.com",
+   "student_id": "S1002",
+   "major": "Mathematics"
+  },
+  {
+   "kind": "student",
+   "name": "Priya Shah",
+   "email": "priya.shah@example.com",
+   "student_id": "S1003",
+   "major": "Biology"
+  },
+  {
+   "kind": "student",
+   "name": "Ethan Brooks",
+   "email": "ethan.brooks@example.com",
+   "student_id": "S1004",
+   "major": "Computer Science"
+  },
+  {
+   "kind": "instructor",
+   "name": "Karen Whitfield",
+   "email": "karen.whitfield@example.com",
+   "employee_id": "E100",
+   "office": "Hall 210"
+  },
+  {
+   "kind": "instructor",
+   "name": "Omar Haddad",
+   "email": "omar.haddad@example.com",
+   "employee_id": "E101",
+   "office": "Hall 115"
+  },
+  {
+   "kind": "ta",
+   "name": "Jordan Lee",
+   "email": "jordan.lee@example.com",
+   "student_id": "S1005",
+   "major": "Computer Science",
+   "employee_id": "E200",
+   "office": "Lab 3",
+   "hours_per_week": 10
+  }
+ ],
+ "enrollments": [
+  {
+   "student_id": "S1001",
+   "course_id": "CS101",
+   "date": "2026-11-20",
+   "status": "enrolled"
+  },
+  {
+   "student_id": "S1001",
+   "course_id": "CS201",
+   "date": "2026-11-20",
+   "status": "enrolled"
+  },
+  {
+   "student_id": "S1002",
+   "course_id": "CS101",
+   "date": "2026-11-21",
+   "status": "enrolled"
+  },
+  {
+   "student_id": "S1002",
+   "course_id": "MATH150",
+   "date": "2026-11-21",
+   "status": "enrolled"
+  },
+  {
+   "student_id": "S1003",
+   "course_id": "MATH150",
+   "date": "2026-11-22",
+   "status": "enrolled"
+  },
+  {
+   "student_id": "S1003",
+   "course_id": "BIO110",
+   "date": "2026-11-22",
+   "status": "enrolled"
+  },
+  {
+   "student_id": "S1004",
+   "course_id": "CS101",
+   "date": "2026-11-23",
+   "status": "enrolled"
+  },
+  {
+   "student_id": "S1004",
+   "course_id": "MATH150",
+   "date": "2026-11-23",
+   "status": "cancelled"
+  },
+  {
+   "student_id": "S1005",
+   "course_id": "CS201",
+   "date": "2026-11-24",
+   "status": "enrolled"
+  }
+ ]
+}
